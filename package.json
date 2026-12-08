@@ -1,0 +1,21 @@
+{
+  "name": "kokserek-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "«Көксерек» интерактивті платформасы (Vercel + Neon PostgreSQL)",
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "migrate": "node scripts/migrate.js",
+    "dev": "node scripts/dev-server.js",
+    "test": "node test/run-all.js",
+    "check:es": "node scripts/check-es.js"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.3.0",
+    "acorn": "^8.12.0"
+  }
+}
